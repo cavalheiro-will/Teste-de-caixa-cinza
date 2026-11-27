@@ -100,4 +100,4 @@ Os testes foram desenvolvidos para identificar possíveis falhas de autenticaç�
 
 Os testes foram executados corretamente e a autenticação funcionou conforme o esperado: o login válido retornou o token de acesso e todas as tentativas inválidas foram rejeitadas. Uma dificuldade foi distinguir os cenários pelas respostas, já que senha incorreta, usuário inexistente e credenciais inválidas retornam a mesma mensagem genérica, o que protege contra a descoberta de usuários cadastrados, mas dá menos detalhes para depuração. Como melhorias, a API poderia retornar HTTP 401 em falhas de autenticação, validar o formato do e-mail e limitar tentativas de login, e os testes poderiam ser automatizados no Postman.
 
-Aluno: Willas Cavalheiro Araujo Lacerda - Curso: Análise e Desenvolvimento de Sistemas - Disciplina: UX/UI Testes de Software - Professor: Fabricio Tonetto.  27/11/2026
+Aluno: Willas Cavalheiro Araujo Lacerda - Curso: Análise e Desenvolvimento de Sistemas - Disciplina: UX/UI Testes de Software - Professor: Fabricio Tonetto -  Data: 27/11/2026
